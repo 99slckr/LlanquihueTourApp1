@@ -1,0 +1,7 @@
+Maria Gonzalez;12345678-9;Guia;Av. Lago 123;Llanquihue;Los Lagos;+56912345678;maria.gonzalez@mail.com
+Pedro Soto;9876543-2;Operador;Calle Volcan 45;Puerto Varas;Los Lagos;+56987654321;pedro.soto@mail.com
+Camila Ruiz;15246789-0;Guia;Pasaje Sur 78;Frutillar;Los Lagos;+56911223344;camila.ruiz@mail.com
+Jorge Martinez;11222333-4;Proveedor;Ruta 5 km 1010;Puerto Montt;Los Lagos;+56955667788;jorge.martinez@mail.com
+Andrea Fuentes;17345678-1;Operador;Av. Costanera 200;Llanquihue;Los Lagos;+56933445566;andrea.fuentes@mail.com
+Luis Carcamo;13456789-5;Proveedor;Camino Rural 33;Fresia;Los Lagos;+56922334455;luis.carcamo@mail.com
+Valentina Diaz;16789012-3;Guia;Calle Las Rosas 12;Puerto Varas;Los Lagos;+56944556677;valentina.diaz@mail.com
